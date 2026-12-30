@@ -1,1 +1,1 @@
-Git for EFI64-DOS corresponding source, including the port, build scripts, upstream Git and runtime sources. Extract and see git/README.md. Other OS build inputs and SDK sources are provided in SOURCE.TGZ on the installer ISO.
+Git for EFI64-DOS corresponding source, including the port, build scripts, upstream Git and runtime sources. Extract and see git/README.md. Other OS build inputs and SDK sources are provided in SOURCE.TXZ on the installer ISO.

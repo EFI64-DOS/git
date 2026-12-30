@@ -1,0 +1,3 @@
+f00 /usr/share/GIT-LICENSE.txt
+f01 /usr/bin/git-remote-https.exe
+f02 /usr/bin/git.exe

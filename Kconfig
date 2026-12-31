@@ -1,0 +1,3 @@
+config GIT
+    bool "Include locally staged Git and HTTPS helper"
+    select TLS

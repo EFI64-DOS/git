@@ -1,11 +1,11 @@
 # Git for EFI64-DOS
 
-This port builds the upstream Git multicall executable and a separate
-smart HTTPS remote helper. The developer disk installs both under
+This port builds the upstream Git multicall executable and separate
+smart HTTP and HTTPS remote helpers. The developer disk installs them under
 `/usr/bin`. Git handles repository discovery, revision selection, pack
 processing, delta resolution, object verification and worktree updates.
-The helper exchanges protocol v2 upload-pack packets with public servers
-through EFI64-DOS's OpenSSL service.
+The helper exchanges protocol v2 upload-pack packets with public servers.
+HTTPS uses EFI64-DOS's OpenSSL service; HTTP uses the native TCP interface.
 
 ## Build
 
@@ -41,8 +41,8 @@ git fetch origin
 git status
 ```
 
-This build supports anonymous read-only HTTPS on port 443, using a direct
-repository URL without redirects. It has no SSH client, authenticated
+This build supports anonymous read-only HTTP and HTTPS, including absolute
+HTTP redirects. It has no SSH client, authenticated
 remote access, push transport, git:// transport or credential prompt.
 Git runs single-threaded with foreground maintenance and no default pager.
 The helper accepts requests up to 65,535 bytes including headers and

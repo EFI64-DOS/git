@@ -60,9 +60,10 @@ run("make","-f","Makefile","-f","edos.mak","uname_S=EFI64DOS","CC=./cc.py",
     "edos_source_dir=.",f"AR={ar}",f"-j{args.j}","edos")
 run("edos-clang","-Os","-I",workspace/"musl-libc/runtime","-c",here/"src/remote.c","-o","remote.obj")
 run("efi64dos-rust-link","-o","git-remote-https.exe","remote.obj")
+run("efi64dos-rust-link","-o","git-remote-http.exe","remote.obj")
 bins=stage/"usr/bin"
 bins.mkdir(parents=True,exist_ok=True)
-for name in ("git.exe","git-remote-https.exe"):
+for name in ("git.exe","git-remote-https.exe","git-remote-http.exe"):
     shutil.copy2(tree/name,bins/name)
 docs=stage/"usr/share"
 docs.mkdir(exist_ok=True)

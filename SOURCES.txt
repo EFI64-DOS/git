@@ -1,6 +1,6 @@
-https://github.com/EFI64-DOS/git/tree/b86859d9723140dee99d79194dd3ac23f63b1238
-https://github.com/EFI64-DOS/gnu/tree/c2e2d94890e76df33ffbcfeb5bee60cfb1e721da
-https://github.com/EFI64-DOS/llvm/tree/c54ce8fc2949cb88af7c4b25f4266d692844e548
-https://github.com/EFI64-DOS/musl-libc/tree/39292e72969b1822441644239ac118e5d484189a
-https://github.com/EFI64-DOS/rust/tree/dd865da4e21d07ca6513211b4671694dcdef1679
-https://github.com/EFI64-DOS/zlib/tree/8f552e591e0ce23260f3dade07060ec23cd67473
+https://github.com/EFI64-DOS/git/tree/e20548b027f08ce6aca64a1c95105fc0a85786cf
+https://github.com/EFI64-DOS/gnu/tree/841e1bf6ea443447b5d282debbb25bcfda02511b
+https://github.com/EFI64-DOS/llvm/tree/ee0d7a9286c08459e27b909d7112026036b3e1c5
+https://github.com/EFI64-DOS/musl-libc/tree/49877c8c9767bf7186dd2b468c5f27885ef5f274
+https://github.com/EFI64-DOS/rust/tree/527d1082390f7a26e5964130bde5ba4fbf2ee9d6
+https://github.com/EFI64-DOS/zlib/tree/d387850aef96281d53c2dd1aa1bbde1083c7a64b
